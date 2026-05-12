@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "username": "renu",
+      "email": "renu@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": "59_rqUq-Qj8"
+    },
+    {
+      "username": "renu",
+      "email": "renu@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "id": "575dsP6j6Tw"
+    },
+    {
+      "username": "priya",
+      "email": "priya@gmail.com",
+      "password": "54321",
+      "confirmPassword": "54321",
+      "id": "BgA9i_OknDo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
